@@ -70,4 +70,7 @@ yarn-error.log*
 
 *.pem
 
+
+# env files
+!.env.example
 config.bat
